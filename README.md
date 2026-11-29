@@ -34,12 +34,15 @@
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **9** public repositories (**2** stars total) · Auto-synced via GitHub Actions on **2026-11-28 UTC**</sub>
+<sub>Showing **12** public repositories (**2** stars total) · Auto-synced via GitHub Actions on **2026-11-29 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**mcpfold**](https://github.com/md1qamar/mcpfold) | Compile bloated MCP servers into a tiny CLI + SKILL.md or fold schemas, 30k-token outputs, multi-turn chains, and secret leaks into ... | TypeScript | MIT | 0 | 2026-11-29 |
+| [**cloakpaste**](https://github.com/md1qamar/cloakpaste) | Zero-cloud, reversible AI privacy cloak — mask secrets, API keys, PII, and client data before pasting into AI, and restore real valu... | TypeScript | MIT | 0 | 2026-11-29 |
+| [**hookwarden**](https://github.com/md1qamar/hookwarden) | Zero-LLM shell AST PreToolUse hook engine, blast-radius classifier, and session-log replay tuner for AI coding agents. | TypeScript | MIT | 0 | 2026-11-29 |
 | [**slopgate**](https://github.com/md1qamar/slopgate) | Zero-LLM AST slop detector, structural clone finder, diff-aware quality gate, and zero-repeat-regression scar ledger for developers ... | TypeScript | MIT | 0 | 2026-11-28 |
 | [**mcpprobe**](https://github.com/md1qamar/mcpprobe) | Zero-LLM protocol fuzzer, capability-matrix verifier, schema auditor, and breaking-change differ for local MCP servers. | TypeScript | MIT | 0 | 2026-11-27 |
 | [**feelcraft**](https://github.com/md1qamar/feelcraft) | Anti-AI-slop motion physics and micro-interaction craft skill for Antigravity, Cursor, Codex, and Claude Code — with a zero-dependen... | JavaScript | MIT | 0 | 2026-11-26 |
