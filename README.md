@@ -34,12 +34,13 @@
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **18** public repositories (**2** stars total) · Auto-synced via GitHub Actions on **2026-12-03 UTC**</sub>
+<sub>Showing **19** public repositories (**2** stars total) · Auto-synced via GitHub Actions on **2026-12-04 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**toolgauge**](https://github.com/md1qamar/toolgauge) | Zero-LLM WebMCP, MCP, and AI-agent tool description auditor, semantic collision detector, and controlled A/B tool-selection evaluati... | TypeScript | MIT | 0 | 2026-12-04 |
 | [**tensorshield**](https://github.com/md1qamar/tensorshield) | Zero-LLM local LLM model-file security auditor and clean GGUF rebuilder for GGUF, Safetensors, PyTorch Pickle, and Jinja2 chat templ... | TypeScript | MIT | 0 | 2026-12-03 |
 | [**flashnote**](https://github.com/md1qamar/flashnote) | 95 KB pure-Win32 Windows note-taking tool that opens instantaneously and stays O(1) fast at 10,000+ notes. | C# | MIT | 0 | 2026-12-03 |
 | [**burnguard**](https://github.com/md1qamar/burnguard) | Zero-LLM AI endpoint cost-drain static auditor, 10-request budget-attack probe, and token-aware rate-limiting SSE proxy. | TypeScript | MIT | 0 | 2026-12-02 |
