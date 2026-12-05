@@ -34,12 +34,14 @@
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **19** public repositories (**2** stars total) · Auto-synced via GitHub Actions on **2026-12-04 UTC**</sub>
+<sub>Showing **21** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-05 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**uiguard**](https://github.com/md1qamar/uiguard) | Zero-LLM Generative UI and MCP-App contract linter, OpenUI-Lang parser/repairer, TypeScript catalog drift checker, and XSS/exfiltrat... | TypeScript | MIT | 0 | 2026-12-05 |
+| [**chronowarp**](https://github.com/md1qamar/chronowarp) | Full-stack synchronized time-travel scrubber for live apps. Warp Node/Python backend and browser clocks in lockstep — zero code edit... | TypeScript | MIT | 1 | 2026-12-04 |
 | [**toolgauge**](https://github.com/md1qamar/toolgauge) | Zero-LLM WebMCP, MCP, and AI-agent tool description auditor, semantic collision detector, and controlled A/B tool-selection evaluati... | TypeScript | MIT | 0 | 2026-12-04 |
 | [**tensorshield**](https://github.com/md1qamar/tensorshield) | Zero-LLM local LLM model-file security auditor and clean GGUF rebuilder for GGUF, Safetensors, PyTorch Pickle, and Jinja2 chat templ... | TypeScript | MIT | 0 | 2026-12-03 |
 | [**flashnote**](https://github.com/md1qamar/flashnote) | 95 KB pure-Win32 Windows note-taking tool that opens instantaneously and stays O(1) fast at 10,000+ notes. | C# | MIT | 0 | 2026-12-03 |
@@ -98,8 +100,8 @@ Ship       publish reproducible open-source releases with CI & verified CLI outp
 ## GitHub Telemetry
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=md1qamar&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;custom_title=GitHub%20Stats" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md1qamar&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=455" alt="Top languages" />
+  <img width="49%" src="./assets/github-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="./assets/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">

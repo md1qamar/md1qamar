@@ -52,10 +52,15 @@ export function computeProfileStats(ownedRepos, userProfile = {}) {
     const lang = r.language || 'Other';
     langCounts.set(lang, (langCounts.get(lang) || 0) + 1);
   }
-  const topLanguages = [...langCounts.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 4)
-    .map(([name, count]) => ({ name, count }));
+  const totalLangRepos = ownedRepos.length || 1;
+  const allLanguages = [...langCounts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([name, count]) => ({
+      name,
+      count,
+      percent: Number(((count / totalLangRepos) * 100).toFixed(1)),
+    }));
+  const topLanguages = allLanguages.slice(0, 4).map(({ name, count }) => ({ name, count }));
 
   const latestRepo = ownedRepos[0] || null;
   return {
@@ -63,7 +68,10 @@ export function computeProfileStats(ownedRepos, userProfile = {}) {
     totalStars,
     totalForks,
     followers: Number(userProfile.followers) || 0,
+    following: Number(userProfile.following) || 0,
+    publicGists: Number(userProfile.public_gists) || 0,
     topLanguages,
+    allLanguages,
     latestRepo: latestRepo
       ? {
           name: latestRepo.name,
@@ -217,6 +225,114 @@ export function buildStatsSvg(stats, dateStr) {
 `;
 }
 
+const LANG_COLORS = {
+  TypeScript: '#3178C6',
+  JavaScript: '#F1E05A',
+  Python: '#3572A5',
+  'C#': '#178600',
+  Rust: '#DEA584',
+  Go: '#00ADD8',
+  Shell: '#89E051',
+  HTML: '#E34C26',
+  CSS: '#563D7C',
+  Other: '#8B949E',
+};
+
+/**
+ * Generates a Tokyo-Night GitHub Stats SVG card locally (replaces flaky external hosts).
+ * @param {ReturnType<typeof computeProfileStats>} stats
+ * @param {string} owner
+ * @param {string} dateStr
+ * @returns {string}
+ */
+export function buildGitHubStatsSvg(stats, owner = DEFAULT_OWNER, dateStr = '') {
+  const rank =
+    stats.totalStars >= 50 || stats.repoCount >= 25
+      ? 'A+'
+      : stats.repoCount >= 10
+        ? 'A'
+        : 'B+';
+  const latest = stats.latestRepo ? `${stats.latestRepo.name}` : '—';
+  const syncLabel = dateStr ? `Synced ${dateStr} UTC` : 'Live GitHub Stats';
+
+  const rows = [
+    { label: 'Total Stars Earned:', value: String(stats.totalStars), color: '#FBBF24', y: 74 },
+    { label: 'Public Tool Repos:', value: String(stats.repoCount), color: '#38BDF8', y: 100 },
+    { label: 'Total Forks:', value: String(stats.totalForks), color: '#A9B1D6', y: 126 },
+    { label: 'Followers:', value: String(stats.followers), color: '#34D399', y: 152 },
+    { label: 'Latest Shipped:', value: latest, color: '#7AA2F7', y: 178 },
+  ];
+
+  const rowsSvg = rows
+    .map(
+      (r) =>
+        `<text x="25" y="${r.y}" fill="#A9B1D6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">${escapeXml(r.label)}</text>
+  <text x="225" y="${r.y}" fill="${r.color}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">${escapeXml(r.value)}</text>`
+    )
+    .join('\n  ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="${escapeXml(owner)} GitHub Stats">
+  <rect width="495" height="195" rx="8" fill="#1A1B27" />
+  <text x="25" y="36" fill="#70A5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">${escapeXml(owner)}&apos;s GitHub Stats</text>
+  <text x="470" y="35" text-anchor="end" fill="#565F89" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">${escapeXml(syncLabel)}</text>
+  ${rowsSvg}
+  <circle cx="408" cy="112" r="40" fill="none" stroke="#292E42" stroke-width="6" />
+  <circle cx="408" cy="112" r="40" fill="none" stroke="#70A5FD" stroke-width="6" stroke-dasharray="210 252" stroke-linecap="round" transform="rotate(-90 408 112)" />
+  <text x="408" y="120" text-anchor="middle" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">${rank}</text>
+</svg>
+`;
+}
+
+/**
+ * Generates a Tokyo-Night Top Languages compact SVG card locally.
+ * @param {ReturnType<typeof computeProfileStats>} stats
+ * @returns {string}
+ */
+export function buildTopLangsSvg(stats) {
+  const langs = (stats.allLanguages || stats.topLanguages || []).slice(0, 8);
+  const total = langs.reduce((s, l) => s + l.count, 0) || 1;
+  const barWidth = 445;
+
+  let cursorX = 25;
+  const segments = langs
+    .map((l, idx) => {
+      const w = idx === langs.length - 1 ? 25 + barWidth - cursorX : Math.max(4, Math.round((l.count / total) * barWidth));
+      const color = LANG_COLORS[l.name] || LANG_COLORS.Other;
+      const rect = `<rect x="${cursorX}" y="54" width="${Math.max(0, w)}" height="9" fill="${color}" />`;
+      cursorX += w;
+      return rect;
+    })
+    .join('\n    ');
+
+  const legendItems = langs
+    .map((l, idx) => {
+      const col = idx % 2;
+      const row = Math.floor(idx / 2);
+      const x = col === 0 ? 25 : 255;
+      const y = 92 + row * 26;
+      const pct = l.percent !== undefined ? l.percent : Number(((l.count / total) * 100).toFixed(1));
+      const color = LANG_COLORS[l.name] || LANG_COLORS.Other;
+      return `<circle cx="${x + 5}" cy="${y - 4}" r="5" fill="${color}" />
+  <text x="${x + 17}" y="${y}" fill="#A9B1D6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">${escapeXml(l.name)} ${pct}%</text>`;
+    })
+    .join('\n  ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="25" y="54" width="${barWidth}" height="9" rx="4.5" />
+    </clipPath>
+  </defs>
+  <rect width="495" height="195" rx="8" fill="#1A1B27" />
+  <text x="25" y="36" fill="#70A5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">Most Used Languages</text>
+  <g clip-path="url(#lang-bar-clip)">
+    ${segments || `<rect x="25" y="54" width="${barWidth}" height="9" fill="#292E42" />`}
+  </g>
+  ${legendItems || `<text x="25" y="92" fill="#A9B1D6" font-size="13">No language data yet</text>`}
+</svg>
+`;
+}
+
 /**
  * Replaces content between HTML comment markers `<!-- key:start -->` and `<!-- key:end -->`.
  * @param {string} markdown
@@ -284,6 +400,8 @@ export async function updateProfileFiles({
   const statsSvgPath = path.join(rootDir, 'assets', 'stats-card.svg');
   fs.mkdirSync(path.dirname(statsSvgPath), { recursive: true });
   fs.writeFileSync(statsSvgPath, buildStatsSvg(stats, dateStr), 'utf8');
+  fs.writeFileSync(path.join(rootDir, 'assets', 'github-stats.svg'), buildGitHubStatsSvg(stats, owner, dateStr), 'utf8');
+  fs.writeFileSync(path.join(rootDir, 'assets', 'top-langs.svg'), buildTopLangsSvg(stats), 'utf8');
 
   return { stats, ownedCount: owned.length };
 }

@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
+  buildGitHubStatsSvg,
   buildReposTable,
   buildStatsSvg,
+  buildTopLangsSvg,
   computeProfileStats,
   escapeXml,
   replaceMarkerBlock,
@@ -76,4 +78,22 @@ test('replaceMarkerBlock replaces only target section cleanly', () => {
   const md = '# Top\n<!-- daily-repos:start -->\nold\n<!-- daily-repos:end -->\n# End\n';
   const next = replaceMarkerBlock(md, 'daily-repos', '| new |');
   assert.equal(next, '# Top\n<!-- daily-repos:start -->\n| new |\n<!-- daily-repos:end -->\n# End\n');
+});
+
+test('buildGitHubStatsSvg and buildTopLangsSvg render local Tokyo-Night SVGs safely', () => {
+  const owned = [
+    { name: 'uiguard', stargazers_count: 3, forks_count: 1, language: 'TypeScript', created_at: '2026-12-05T00:00:00Z' },
+    { name: 'ironvault', stargazers_count: 2, forks_count: 0, language: 'Python', created_at: '2026-11-26T00:00:00Z' },
+  ];
+  const stats = computeProfileStats(owned, { followers: 7 });
+  const ghSvg = buildGitHubStatsSvg(stats, 'md1qamar', '2026-12-05');
+  assert.ok(ghSvg.includes('<svg'));
+  assert.ok(ghSvg.includes('md1qamar&apos;s GitHub Stats'));
+  assert.ok(ghSvg.includes('uiguard'));
+
+  const langSvg = buildTopLangsSvg(stats);
+  assert.ok(langSvg.includes('<svg'));
+  assert.ok(langSvg.includes('Most Used Languages'));
+  assert.ok(langSvg.includes('TypeScript 50%'));
+  assert.ok(langSvg.includes('Python 50%'));
 });
