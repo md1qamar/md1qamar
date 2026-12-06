@@ -34,12 +34,13 @@
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **21** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-05 UTC**</sub>
+<sub>Showing **22** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-06 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**contextrot**](https://github.com/md1qamar/contextrot) | Zero-LLM AGENTS.md, CLAUDE.md, GEMINI.md, and .cursor/rules rot detector, AST/script grounder, deterministic-lock advisor, cross-har... | TypeScript | MIT | 0 | 2026-12-06 |
 | [**uiguard**](https://github.com/md1qamar/uiguard) | Zero-LLM Generative UI and MCP-App contract linter, OpenUI-Lang parser/repairer, TypeScript catalog drift checker, and XSS/exfiltrat... | TypeScript | MIT | 0 | 2026-12-05 |
 | [**chronowarp**](https://github.com/md1qamar/chronowarp) | Full-stack synchronized time-travel scrubber for live apps. Warp Node/Python backend and browser clocks in lockstep — zero code edit... | TypeScript | MIT | 1 | 2026-12-04 |
 | [**toolgauge**](https://github.com/md1qamar/toolgauge) | Zero-LLM WebMCP, MCP, and AI-agent tool description auditor, semantic collision detector, and controlled A/B tool-selection evaluati... | TypeScript | MIT | 0 | 2026-12-04 |
