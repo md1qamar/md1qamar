@@ -118,6 +118,71 @@ export function buildReposTable(ownedRepos) {
 }
 
 /**
+ * Extracts `owner/repo` from a GitHub repository API URL or HTML URL.
+ * @param {Record<string, any>} item
+ * @returns {string}
+ */
+export function extractRepoFullName(item) {
+  if (item?.repository?.nameWithOwner) return String(item.repository.nameWithOwner);
+  const apiUrl = String(item?.repository_url || '');
+  const apiMatch = apiUrl.match(/\/repos\/([^/]+\/[^/]+)$/);
+  if (apiMatch) return apiMatch[1];
+
+  const htmlUrl = String(item?.html_url || '');
+  const htmlMatch = htmlUrl.match(/^https?:\/\/github\.com\/([^/]+\/[^/]+)\/pull\/\d+/);
+  return htmlMatch ? htmlMatch[1] : 'unknown/repo';
+}
+
+/**
+ * Computes summary counts for merged external pull requests.
+ * @param {Array<Record<string, any>>} prs
+ * @param {number} [totalCount]
+ */
+export function computeContributionStats(prs, totalCount) {
+  const items = Array.isArray(prs) ? prs : [];
+  const repos = new Set(items.map((pr) => extractRepoFullName(pr)).filter((r) => r !== 'unknown/repo'));
+  return {
+    mergedCount: typeof totalCount === 'number' && totalCount >= items.length ? totalCount : items.length,
+    repoCount: repos.size,
+  };
+}
+
+/**
+ * Generates the Markdown table for recent merged external pull requests.
+ * @param {Array<Record<string, any>>} prs
+ * @param {number} [limit]
+ * @returns {string}
+ */
+export function buildContributionsTable(prs, limit = 12) {
+  const items = (Array.isArray(prs) ? prs : []).slice(0, limit);
+  if (items.length === 0) {
+    return '_No merged external pull requests indexed yet._';
+  }
+
+  const rows = [
+    '| Project | Merged Pull Request | Date |',
+    '| --- | --- | --- |',
+  ];
+
+  for (const pr of items) {
+    const repo = extractRepoFullName(pr);
+    const repoUrl = `https://github.com/${repo}`;
+    const num = Number(pr.number) || '';
+    const rawTitle = String(pr.title || 'Pull Request')
+      .replace(/\|/g, '\\|')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const title = rawTitle.length > 88 ? `${rawTitle.slice(0, 85)}...` : rawTitle;
+    const prUrl = pr.html_url || pr.url || `${repoUrl}/pull/${num}`;
+    const mergedDate = String(pr.pull_request?.merged_at || pr.closed_at || pr.closedAt || pr.updated_at || '').slice(0, 10) || '—';
+
+    rows.push(`| [**${repo}**](${repoUrl}) | [#${num} — ${title}](${prUrl}) | ${mergedDate} |`);
+  }
+
+  return rows.join('\n');
+}
+
+/**
  * Generates a repo-local SVG card reflecting live GitHub stats without third-party SVG hosts.
  * @param {ReturnType<typeof computeProfileStats>} stats
  * @param {string} dateStr
@@ -395,6 +460,28 @@ export async function updateProfileFiles({
   let readme = fs.readFileSync(readmePath, 'utf8');
   readme = replaceMarkerBlock(readme, 'shipped-stats', statsSummary);
   readme = replaceMarkerBlock(readme, 'daily-repos', tableMd);
+
+  let mergedPrCount = 0;
+  if (readme.includes('<!-- merged-prs:start -->')) {
+    const searchResult = fixtureData?.mergedPrs
+      ? fixtureData.mergedPrs
+      : await fetchJson(
+          `https://api.github.com/search/issues?q=${encodeURIComponent(`author:${owner} type:pr is:merged -user:${owner}`)}&sort=updated&order=desc&per_page=100`,
+          token
+        );
+    const prItems = Array.isArray(searchResult) ? searchResult : searchResult?.items || [];
+    const totalCount = Array.isArray(searchResult) ? prItems.length : searchResult?.total_count;
+    const contribStats = computeContributionStats(prItems, totalCount);
+    mergedPrCount = contribStats.mergedCount;
+    const contribSummary = `<sub>**${contribStats.mergedCount}** merged pull requests across **${contribStats.repoCount}** external open-source repositories · Auto-synced on **${dateStr} UTC**</sub>`;
+    const contribTable = buildContributionsTable(prItems, 12);
+
+    if (readme.includes('<!-- merged-prs-stats:start -->')) {
+      readme = replaceMarkerBlock(readme, 'merged-prs-stats', contribSummary);
+    }
+    readme = replaceMarkerBlock(readme, 'merged-prs', contribTable);
+  }
+
   fs.writeFileSync(readmePath, readme, 'utf8');
 
   const statsSvgPath = path.join(rootDir, 'assets', 'stats-card.svg');
@@ -403,7 +490,7 @@ export async function updateProfileFiles({
   fs.writeFileSync(path.join(rootDir, 'assets', 'github-stats.svg'), buildGitHubStatsSvg(stats, owner, dateStr), 'utf8');
   fs.writeFileSync(path.join(rootDir, 'assets', 'top-langs.svg'), buildTopLangsSvg(stats), 'utf8');
 
-  return { stats, ownedCount: owned.length };
+  return { stats, ownedCount: owned.length, mergedPrCount };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

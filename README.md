@@ -5,6 +5,8 @@
 <br />
 
 [![GitHub](https://img.shields.io/badge/GITHUB-md1qamar-0B1220?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B&color=0B1220)](https://github.com/md1qamar)
+[![X](https://img.shields.io/badge/X-@md1qamar-0B1220?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A&color=0B1220)](https://x.com/md1qamar)
+[![Open to Contract](https://img.shields.io/badge/STATUS-OPEN%20FOR%20CONTRACT%20%26%20BOUNTIES-0B1220?style=for-the-badge&labelColor=059669&color=0B1220)](#work-with-me)
 [![Follow](https://img.shields.io/github/followers/md1qamar?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=7C3AED&color=0B1220)](https://github.com/md1qamar?tab=followers)
 [![BugCast](https://img.shields.io/badge/TOOL-BugCast-0B1220?style=for-the-badge&labelColor=0284C7&color=0B1220)](https://github.com/md1qamar/bugcast)
 [![SmokeProof](https://img.shields.io/badge/TOOL-SmokeProof-0B1220?style=for-the-badge&labelColor=10B981&color=0B1220)](https://github.com/md1qamar/smokeproof)
@@ -25,7 +27,45 @@
 | **Verify AI-built web apps before shipping** | [**SmokeProof**](https://github.com/md1qamar/smokeproof) — Chaos browser testing, demo GIFs, visual review &amp; MCP tools |
 | **Capture bug reports with auto secret redaction** | [**BugCast**](https://github.com/md1qamar/bugcast) — Local screen recording, terminal sync, cURL/Playwright repros |
 | **Audit third-party `SKILL.md` agent skills** | [**SkillVet**](https://github.com/md1qamar/skillvet) — Prompt-injection scanner, broken-ref detector &amp; spec linter |
-| **Collaborate on custom software or PWAs** | [Connect below](#connect) — Custom workflow automation &amp; database architecture |
+| **Collaborate on custom software or PWAs** | [Work with me](#work-with-me) — Custom workflow automation, DevTools &amp; database architecture |
+
+---
+
+## Work With Me
+
+Available for **paid open-source sprints, contract engineering, and custom software delivery**:
+
+- **AI Agent &amp; MCP Infrastructure:** Building and hardening TypeScript/Node.js &amp; Python CLIs, MCP servers, context-slicing tools, and agent verification gates.
+- **Browser QA &amp; Automation Pipelines:** Playwright-based end-to-end verification, regression suites, and local-first diagnostic tooling.
+- **Open-Source Backlog &amp; Integrations:** Rapidly shipping well-tested bug fixes, docs, and production features across unfamiliar codebases.
+- **Custom Business Systems &amp; PWAs:** Offline-capable web apps, relational ledgers, and operational workflows replacing manual spreadsheets.
+
+> Maintainers &amp; Founders: Need fast, test-backed PRs or part-time engineering help? Reach out via [md1qamar@gmail.com](mailto:md1qamar@gmail.com) or [X (`@md1qamar`)](https://x.com/md1qamar).
+
+---
+
+## Merged Open-Source Contributions
+
+<!-- merged-prs-stats:start -->
+<sub>**25** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-08 UTC**</sub>
+<!-- merged-prs-stats:end -->
+
+<!-- merged-prs:start -->
+| Project | Merged Pull Request | Date |
+| --- | --- | --- |
+| [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
+| [**escoffier-labs/brigadestack**](https://github.com/escoffier-labs/brigadestack) | [#3411 — test(skills): verify history --limit returns newest install first](https://github.com/escoffier-labs/brigadestack/pull/3411) | 2026-12-07 |
+| [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#35 — fix(text-input): only check TextInput imported from react-native](https://github.com/imssurya/eslint-plugin-native-a11y/pull/35) | 2026-12-07 |
+| [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#32 — fix(has-valid-aria-props): allow web-only aria-* props in .web.* files](https://github.com/imssurya/eslint-plugin-native-a11y/pull/32) | 2026-12-07 |
+| [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#31 — chore(action): expose skipped and failure-groups outputs](https://github.com/surkuar/spectra-report/pull/31) | 2026-12-07 |
+| [**nyx60002/pygrit**](https://github.com/nyx60002/pygrit) | [#24 — fix(discover): skip test classes requiring constructor args with clear on_skip error](https://github.com/nyx60002/pygrit/pull/24) | 2026-12-05 |
+| [**voyager-browser/voyager**](https://github.com/voyager-browser/voyager) | [#402 — chore(deps): update minimatch to v11.0.10](https://github.com/voyager-browser/voyager/pull/402) | 2026-12-05 |
+| [**dmae97/omk**](https://github.com/dmae97/omk) | [#560 — test(coding-agent): add unit tests for filterSandboxEnv (#556)](https://github.com/dmae97/omk/pull/560) | 2026-12-05 |
+| [**supabase/storage**](https://github.com/supabase/storage) | [#1775 — fix(iceberg): advertise supported endpoints in /v1/config](https://github.com/supabase/storage/pull/1775) | 2026-12-04 |
+| [**Masar-X/Masar-x**](https://github.com/Masar-X/Masar-x) | [#433 — fix(desktop): avoid burning update check rate-limit window on error](https://github.com/Masar-X/Masar-x/pull/433) | 2026-12-02 |
+| [**Masar-X/Masar-x**](https://github.com/Masar-X/Masar-x) | [#434 — perf(web): hoist markdownComponents in ChatMessageItem to module scope](https://github.com/Masar-X/Masar-x/pull/434) | 2026-12-02 |
+| [**Stellar-Soroban/trueroll**](https://github.com/Stellar-Soroban/trueroll) | [#50 — fix(frontend): sync saved games across tabs with storage listener](https://github.com/Stellar-Soroban/trueroll/pull/50) | 2026-12-02 |
+<!-- merged-prs:end -->
 
 ---
 
@@ -34,19 +74,20 @@
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **23** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-07 UTC**</sub>
+<sub>Showing **24** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-08 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**testlens**](https://github.com/md1qamar/testlens) | Zero-LLM test quality & AST mutation oracle analyzer: detects test theater, runs isolated AST mutation testing, and verifies red-to-... | TypeScript | MIT | 0 | 2026-12-08 |
 | [**rowguard**](https://github.com/md1qamar/rowguard) | Zero-LLM silent data-loss and pipeline conservation gate: AST catch-and-skip auditor, XML/CSV/JSON/NDJSON row-conservation profiler,... | TypeScript | MIT | 0 | 2026-12-07 |
 | [**contextrot**](https://github.com/md1qamar/contextrot) | Zero-LLM AGENTS.md, CLAUDE.md, GEMINI.md, and .cursor/rules rot detector, AST/script grounder, deterministic-lock advisor, cross-har... | TypeScript | MIT | 0 | 2026-12-06 |
 | [**uiguard**](https://github.com/md1qamar/uiguard) | Zero-LLM Generative UI and MCP-App contract linter, OpenUI-Lang parser/repairer, TypeScript catalog drift checker, and XSS/exfiltrat... | TypeScript | MIT | 0 | 2026-12-05 |
 | [**chronowarp**](https://github.com/md1qamar/chronowarp) | Full-stack synchronized time-travel scrubber for live apps. Warp Node/Python backend and browser clocks in lockstep — zero code edit... | TypeScript | MIT | 1 | 2026-12-04 |
 | [**toolgauge**](https://github.com/md1qamar/toolgauge) | Zero-LLM WebMCP, MCP, and AI-agent tool description auditor, semantic collision detector, and controlled A/B tool-selection evaluati... | TypeScript | MIT | 0 | 2026-12-04 |
 | [**tensorshield**](https://github.com/md1qamar/tensorshield) | Zero-LLM local LLM model-file security auditor and clean GGUF rebuilder for GGUF, Safetensors, PyTorch Pickle, and Jinja2 chat templ... | TypeScript | MIT | 0 | 2026-12-03 |
-| [**flashnote**](https://github.com/md1qamar/flashnote) | 95 KB pure-Win32 Windows note-taking tool that opens instantaneously and stays O(1) fast at 10,000+ notes. | C# | MIT | 0 | 2026-12-03 |
+| [**flashnote**](https://github.com/md1qamar/flashnote) | 110 KB pure-Win32 Windows note-taking tool with frameless sticky notes that opens instantaneously and stays O(1) fast at 10,000+ notes. | C# | MIT | 0 | 2026-12-03 |
 | [**burnguard**](https://github.com/md1qamar/burnguard) | Zero-LLM AI endpoint cost-drain static auditor, 10-request budget-attack probe, and token-aware rate-limiting SSE proxy. | TypeScript | MIT | 0 | 2026-12-02 |
 | [**archink**](https://github.com/md1qamar/archink) | Zero-LLM editorial SVG & interactive HTML diagram compiler, codebase topology extractor, Mermaid-to-SVG engine, and architecture dri... | TypeScript | MIT | 0 | 2026-12-01 |
 | [**cipherbom**](https://github.com/md1qamar/cipherbom) | Zero-LLM CycloneDX 1.6 CBOM generator, quantum and lattice exposure analyzer, ASN.1 PEM/JWK/SSH inspector, and crypto-agility gate. | TypeScript | MIT | 0 | 2026-12-01 |
@@ -135,12 +176,21 @@ Ship       publish reproducible open-source releases with CI & verified CLI outp
 
 ## Connect
 
+- **Email:** [md1qamar@gmail.com](mailto:md1qamar@gmail.com)
 - **GitHub:** https://github.com/md1qamar
-<!-- Uncomment and fill your real links when ready:
+- **X (Twitter):** https://x.com/md1qamar
+- **Support / Tips:** https://buymeacoffee.com/md1qamar
+<!-- Uncomment and fill your LinkedIn / Portfolio when ready:
 - **LinkedIn:** https://www.linkedin.com/in/your-handle
 - **Portfolio:** https://your-domain.com
-- **Email:** you@example.com
+
 -->
+
+<p align="center">
+  <a href="https://buymeacoffee.com/md1qamar">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50" />
+  </a>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=md1qamar&amp;color=38bdf8&amp;style=flat-square" alt="Profile Views" />

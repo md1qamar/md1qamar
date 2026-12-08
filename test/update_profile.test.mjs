@@ -1,12 +1,15 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
+  buildContributionsTable,
   buildGitHubStatsSvg,
   buildReposTable,
   buildStatsSvg,
   buildTopLangsSvg,
+  computeContributionStats,
   computeProfileStats,
   escapeXml,
+  extractRepoFullName,
   replaceMarkerBlock,
   selectOwnedRepos,
 } from '../scripts/update_profile.mjs';
@@ -96,4 +99,35 @@ test('buildGitHubStatsSvg and buildTopLangsSvg render local Tokyo-Night SVGs saf
   assert.ok(langSvg.includes('Most Used Languages'));
   assert.ok(langSvg.includes('TypeScript 50%'));
   assert.ok(langSvg.includes('Python 50%'));
+});
+
+test('extractRepoFullName, computeContributionStats, and buildContributionsTable format merged PRs', () => {
+  const prs = [
+    {
+      number: 1775,
+      title: 'fix(iceberg): advertise supported endpoints | v1',
+      html_url: 'https://github.com/supabase/storage/pull/1775',
+      repository_url: 'https://api.github.com/repos/supabase/storage',
+      closed_at: '2026-12-04T19:54:08Z',
+    },
+    {
+      number: 35,
+      title: 'fix(text-input): check react-native import',
+      html_url: 'https://github.com/imssurya/eslint-plugin-native-a11y/pull/35',
+      closed_at: '2026-12-07T15:20:26Z',
+    },
+  ];
+
+  assert.equal(extractRepoFullName(prs[0]), 'supabase/storage');
+  assert.equal(extractRepoFullName(prs[1]), 'imssurya/eslint-plugin-native-a11y');
+
+  const stats = computeContributionStats(prs, 25);
+  assert.equal(stats.mergedCount, 25);
+  assert.equal(stats.repoCount, 2);
+
+  const table = buildContributionsTable(prs, 1);
+  assert.ok(table.includes('[**supabase/storage**](https://github.com/supabase/storage)'));
+  assert.ok(table.includes('#1775 — fix(iceberg): advertise supported endpoints \\| v1'));
+  assert.ok(table.includes('2026-12-04'));
+  assert.equal(table.includes('#35'), false);
 });
