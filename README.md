@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**25** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-09 UTC**</sub>
+<sub>**25** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-10 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **24** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-09 UTC**</sub>
+<sub>Showing **25** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-10 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**agentclock**](https://github.com/md1qamar/agentclock) | Zero-LLM wall-clock runtime profiler, dependency-DAG critical-path analyzer, tool-overhead benchmarker, and thrash detector for AI c... | TypeScript | MIT | 0 | 2026-12-10 |
 | [**testlens**](https://github.com/md1qamar/testlens) | Zero-LLM test quality & AST mutation oracle analyzer: detects test theater, runs isolated AST mutation testing, and verifies red-to-... | TypeScript | MIT | 0 | 2026-12-08 |
 | [**rowguard**](https://github.com/md1qamar/rowguard) | Zero-LLM silent data-loss and pipeline conservation gate: AST catch-and-skip auditor, XML/CSV/JSON/NDJSON row-conservation profiler,... | TypeScript | MIT | 0 | 2026-12-07 |
 | [**contextrot**](https://github.com/md1qamar/contextrot) | Zero-LLM AGENTS.md, CLAUDE.md, GEMINI.md, and .cursor/rules rot detector, AST/script grounder, deterministic-lock advisor, cross-har... | TypeScript | MIT | 0 | 2026-12-06 |
