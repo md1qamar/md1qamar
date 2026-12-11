@@ -47,12 +47,16 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**25** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-10 UTC**</sub>
+<sub>**29** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-11 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#139 — test(criteria-compare): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/139) | 2026-12-10 |
+| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#136 — chore(types): annotate criteria_import, from_doc, jira and version_check (#107)](https://github.com/gal-a/qikly/pull/136) | 2026-12-10 |
+| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#138 — test(approval): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/138) | 2026-12-10 |
+| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#137 — test(from-doc): cover all 10 missed faults (#109)](https://github.com/gal-a/qikly/pull/137) | 2026-12-10 |
 | [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
 | [**escoffier-labs/brigadestack**](https://github.com/escoffier-labs/brigadestack) | [#3411 — test(skills): verify history --limit returns newest install first](https://github.com/escoffier-labs/brigadestack/pull/3411) | 2026-12-07 |
 | [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#35 — fix(text-input): only check TextInput imported from react-native](https://github.com/imssurya/eslint-plugin-native-a11y/pull/35) | 2026-12-07 |
@@ -61,10 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**nyx60002/pygrit**](https://github.com/nyx60002/pygrit) | [#24 — fix(discover): skip test classes requiring constructor args with clear on_skip error](https://github.com/nyx60002/pygrit/pull/24) | 2026-12-05 |
 | [**voyager-browser/voyager**](https://github.com/voyager-browser/voyager) | [#402 — chore(deps): update minimatch to v11.0.10](https://github.com/voyager-browser/voyager/pull/402) | 2026-12-05 |
 | [**dmae97/omk**](https://github.com/dmae97/omk) | [#560 — test(coding-agent): add unit tests for filterSandboxEnv (#556)](https://github.com/dmae97/omk/pull/560) | 2026-12-05 |
-| [**supabase/storage**](https://github.com/supabase/storage) | [#1775 — fix(iceberg): advertise supported endpoints in /v1/config](https://github.com/supabase/storage/pull/1775) | 2026-12-04 |
-| [**Masar-X/Masar-x**](https://github.com/Masar-X/Masar-x) | [#433 — fix(desktop): avoid burning update check rate-limit window on error](https://github.com/Masar-X/Masar-x/pull/433) | 2026-12-02 |
-| [**Masar-X/Masar-x**](https://github.com/Masar-X/Masar-x) | [#434 — perf(web): hoist markdownComponents in ChatMessageItem to module scope](https://github.com/Masar-X/Masar-x/pull/434) | 2026-12-02 |
-| [**Stellar-Soroban/trueroll**](https://github.com/Stellar-Soroban/trueroll) | [#50 — fix(frontend): sync saved games across tabs with storage listener](https://github.com/Stellar-Soroban/trueroll/pull/50) | 2026-12-02 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **25** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-10 UTC**</sub>
+<sub>Showing **26** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-11 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**untaint**](https://github.com/md1qamar/untaint) | Zero-LLM indirect prompt-injection firewall, Unicode steganography decoder, hidden-channel scanner, and diff/PR sanitizer for AI cod... | TypeScript | MIT | 0 | 2026-12-11 |
 | [**agentclock**](https://github.com/md1qamar/agentclock) | Zero-LLM wall-clock runtime profiler, dependency-DAG critical-path analyzer, tool-overhead benchmarker, and thrash detector for AI c... | TypeScript | MIT | 0 | 2026-12-10 |
 | [**testlens**](https://github.com/md1qamar/testlens) | Zero-LLM test quality & AST mutation oracle analyzer: detects test theater, runs isolated AST mutation testing, and verifies red-to-... | TypeScript | MIT | 0 | 2026-12-08 |
 | [**rowguard**](https://github.com/md1qamar/rowguard) | Zero-LLM silent data-loss and pipeline conservation gate: AST catch-and-skip auditor, XML/CSV/JSON/NDJSON row-conservation profiler,... | TypeScript | MIT | 0 | 2026-12-07 |
