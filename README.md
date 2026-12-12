@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**29** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-11 UTC**</sub>
+<sub>**29** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-12 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **26** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-11 UTC**</sub>
+<sub>Showing **27** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-12 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**typewall**](https://github.com/md1qamar/typewall) | Zero-LLM TypeScript runtime-boundary auditor, TypeChecker-powered runtime guard synthesizer, ESM portability checker, and adversaria... | TypeScript | MIT | 0 | 2026-12-12 |
 | [**untaint**](https://github.com/md1qamar/untaint) | Zero-LLM indirect prompt-injection firewall, Unicode steganography decoder, hidden-channel scanner, and diff/PR sanitizer for AI cod... | TypeScript | MIT | 0 | 2026-12-11 |
 | [**agentclock**](https://github.com/md1qamar/agentclock) | Zero-LLM wall-clock runtime profiler, dependency-DAG critical-path analyzer, tool-overhead benchmarker, and thrash detector for AI c... | TypeScript | MIT | 0 | 2026-12-10 |
 | [**testlens**](https://github.com/md1qamar/testlens) | Zero-LLM test quality & AST mutation oracle analyzer: detects test theater, runs isolated AST mutation testing, and verifies red-to-... | TypeScript | MIT | 0 | 2026-12-08 |
