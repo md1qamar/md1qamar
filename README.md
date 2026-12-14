@@ -47,12 +47,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**29** merged pull requests across **19** external open-source repositories · Auto-synced on **2026-12-13 UTC**</sub>
+<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-14 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | [#379 — docs: fix broken example links in both published MCP guides](https://github.com/ZHangZHengEric/Sage/pull/379) | 2026-12-14 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#139 — test(criteria-compare): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/139) | 2026-12-10 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#136 — chore(types): annotate criteria_import, from_doc, jira and version_check (#107)](https://github.com/gal-a/qikly/pull/136) | 2026-12-10 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#138 — test(approval): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/138) | 2026-12-10 |
@@ -64,7 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#31 — chore(action): expose skipped and failure-groups outputs](https://github.com/surkuar/spectra-report/pull/31) | 2026-12-07 |
 | [**nyx60002/pygrit**](https://github.com/nyx60002/pygrit) | [#24 — fix(discover): skip test classes requiring constructor args with clear on_skip error](https://github.com/nyx60002/pygrit/pull/24) | 2026-12-05 |
 | [**voyager-browser/voyager**](https://github.com/voyager-browser/voyager) | [#402 — chore(deps): update minimatch to v11.0.10](https://github.com/voyager-browser/voyager/pull/402) | 2026-12-05 |
-| [**dmae97/omk**](https://github.com/dmae97/omk) | [#560 — test(coding-agent): add unit tests for filterSandboxEnv (#556)](https://github.com/dmae97/omk/pull/560) | 2026-12-05 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,7 +74,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **28** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-13 UTC**</sub>
+<sub>Showing **29** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-14 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
@@ -100,6 +100,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**cloakpaste**](https://github.com/md1qamar/cloakpaste) | Zero-cloud, reversible AI privacy cloak — mask secrets, API keys, PII, and client data before pasting into AI, and restore real valu... | TypeScript | MIT | 0 | 2026-11-29 |
 | [**hookwarden**](https://github.com/md1qamar/hookwarden) | Zero-LLM shell AST PreToolUse hook engine, blast-radius classifier, and session-log replay tuner for AI coding agents. | TypeScript | MIT | 0 | 2026-11-29 |
 | [**slopgate**](https://github.com/md1qamar/slopgate) | Zero-LLM AST slop detector, structural clone finder, diff-aware quality gate, and zero-repeat-regression scar ledger for developers ... | TypeScript | MIT | 0 | 2026-11-28 |
+| [**pycorscage**](https://github.com/md1qamar/pycorscage) | Zero-dependency Python CORS security policy engine, WSGI and ASGI 3.0 middleware, and CLI auditor | — | MIT | 0 | 2026-11-27 |
 | [**mcpprobe**](https://github.com/md1qamar/mcpprobe) | Zero-LLM protocol fuzzer, capability-matrix verifier, schema auditor, and breaking-change differ for local MCP servers. | TypeScript | MIT | 0 | 2026-11-27 |
 | [**feelcraft**](https://github.com/md1qamar/feelcraft) | Anti-AI-slop motion physics and micro-interaction craft skill for Antigravity, Cursor, Codex, and Claude Code — with a zero-dependen... | JavaScript | MIT | 0 | 2026-11-26 |
 | [**tokenslice**](https://github.com/md1qamar/tokenslice) | Surgical AST context slicer, terminal log compressor, and token-efficiency benchmark for AI coding agents. | TypeScript | MIT | 0 | 2026-11-26 |
