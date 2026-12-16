@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-14 UTC**</sub>
+<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-16 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,7 +74,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **29** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-14 UTC**</sub>
+<sub>Showing **29** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-16 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
