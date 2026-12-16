@@ -53,12 +53,12 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
 | [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | [#379 — docs: fix broken example links in both published MCP guides](https://github.com/ZHangZHengEric/Sage/pull/379) | 2026-12-14 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#139 — test(criteria-compare): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/139) | 2026-12-10 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#136 — chore(types): annotate criteria_import, from_doc, jira and version_check (#107)](https://github.com/gal-a/qikly/pull/136) | 2026-12-10 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#138 — test(approval): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/138) | 2026-12-10 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#137 — test(from-doc): cover all 10 missed faults (#109)](https://github.com/gal-a/qikly/pull/137) | 2026-12-10 |
-| [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
 | [**escoffier-labs/brigadestack**](https://github.com/escoffier-labs/brigadestack) | [#3411 — test(skills): verify history --limit returns newest install first](https://github.com/escoffier-labs/brigadestack/pull/3411) | 2026-12-07 |
 | [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#35 — fix(text-input): only check TextInput imported from react-native](https://github.com/imssurya/eslint-plugin-native-a11y/pull/35) | 2026-12-07 |
 | [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#32 — fix(has-valid-aria-props): allow web-only aria-* props in .web.* files](https://github.com/imssurya/eslint-plugin-native-a11y/pull/32) | 2026-12-07 |
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **29** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-16 UTC**</sub>
+<sub>Showing **30** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-16 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**depdiet**](https://github.com/md1qamar/depdiet) | Zero-LLM dependency bloat auditor, AI-SDK weight and API-surface profiler, tree-shake opt-out gate, lockfile diff guard, and thin-cl... | TypeScript | MIT | 0 | 2026-12-16 |
 | [**clearance**](https://github.com/md1qamar/clearance) | Zero-LLM principal-aware capability firewall, cryptographic human-approval escrow, guard false-positive calibrator, and tool-authori... | TypeScript | MIT | 0 | 2026-12-13 |
 | [**typewall**](https://github.com/md1qamar/typewall) | Zero-LLM TypeScript runtime-boundary auditor, TypeChecker-powered runtime guard synthesizer, ESM portability checker, and adversaria... | TypeScript | MIT | 0 | 2026-12-12 |
 | [**untaint**](https://github.com/md1qamar/untaint) | Zero-LLM indirect prompt-injection firewall, Unicode steganography decoder, hidden-channel scanner, and diff/PR sanitizer for AI cod... | TypeScript | MIT | 0 | 2026-12-11 |
