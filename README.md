@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-17 UTC**</sub>
+<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-18 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **31** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-17 UTC**</sub>
+<sub>Showing **32** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-18 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**diffprism**](https://github.com/md1qamar/diffprism) | Zero-LLM semantic PR diff decomposer, AST noise classifier, dependency-ordered review roadmap, caller-break hazard detector, and int... | TypeScript | MIT | 0 | 2026-12-18 |
 | [**passband**](https://github.com/md1qamar/passband) | Zero-LLM N-run statistical eval gate, Wilson/Clopper-Pearson CI engine, pass@k vs pass^k profiler, SPRT runner, and multi-agent loop... | TypeScript | MIT | 0 | 2026-12-17 |
 | [**depdiet**](https://github.com/md1qamar/depdiet) | Zero-LLM dependency bloat auditor, AI-SDK weight and API-surface profiler, tree-shake opt-out gate, lockfile diff guard, and thin-cl... | TypeScript | MIT | 0 | 2026-12-16 |
 | [**clearance**](https://github.com/md1qamar/clearance) | Zero-LLM principal-aware capability firewall, cryptographic human-approval escrow, guard false-positive calibrator, and tool-authori... | TypeScript | MIT | 0 | 2026-12-13 |
