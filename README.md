@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-19 UTC**</sub>
+<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-20 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **33** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-19 UTC**</sub>
+<sub>Showing **34** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-20 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**retryguard**](https://github.com/md1qamar/retryguard) | Zero-LLM retry-amplification, idempotency, and stream-span resilience auditor for TypeScript and Python AI/API codebases. | TypeScript | MIT | 0 | 2026-12-20 |
 | [**factspan**](https://github.com/md1qamar/factspan) | Zero-LLM epistemic grounding & abstention gate for AI agent traces: detects ignored incomplete-evidence signals, swallowed tool erro... | TypeScript | MIT | 0 | 2026-12-19 |
 | [**diffprism**](https://github.com/md1qamar/diffprism) | Zero-LLM semantic PR diff decomposer, AST noise classifier, dependency-ordered review roadmap, caller-break hazard detector, and int... | TypeScript | MIT | 0 | 2026-12-18 |
 | [**passband**](https://github.com/md1qamar/passband) | Zero-LLM N-run statistical eval gate, Wilson/Clopper-Pearson CI engine, pass@k vs pass^k profiler, SPRT runner, and multi-agent loop... | TypeScript | MIT | 0 | 2026-12-17 |
