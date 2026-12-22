@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-21 UTC**</sub>
+<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-22 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,12 +74,14 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **35** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-21 UTC**</sub>
+<sub>Showing **37** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-22 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**wifidrop**](https://github.com/md1qamar/wifidrop) | Secure, zero-dependency local WiFi file & text receiver via QR code + 6-digit PIN | Python | — | 0 | 2026-12-22 |
+| [**mergemesh**](https://github.com/md1qamar/mergemesh) | Zero-LLM multi-agent worktree conflict predictor, cross-branch AST signature-drift & duplicate-helper auditor, loop oscillation dete... | TypeScript | MIT | 0 | 2026-12-22 |
 | [**cachefence**](https://github.com/md1qamar/cachefence) | Zero-LLM cross-tenant semantic cache, prompt-cache, and stale-context isolation auditor, trace forensics engine, and live canary pro... | TypeScript | MIT | 0 | 2026-12-21 |
 | [**retryguard**](https://github.com/md1qamar/retryguard) | Zero-LLM retry-amplification, idempotency, and stream-span resilience auditor for TypeScript and Python AI/API codebases. | TypeScript | MIT | 0 | 2026-12-20 |
 | [**factspan**](https://github.com/md1qamar/factspan) | Zero-LLM epistemic grounding & abstention gate for AI agent traces: detects ignored incomplete-evidence signals, swallowed tool erro... | TypeScript | MIT | 0 | 2026-12-19 |
