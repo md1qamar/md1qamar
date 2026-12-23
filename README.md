@@ -47,12 +47,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**30** merged pull requests across **20** external open-source repositories · Auto-synced on **2026-12-22 UTC**</sub>
+<sub>**31** merged pull requests across **21** external open-source repositories · Auto-synced on **2026-12-23 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**draarivpatel-ui/pycorscage**](https://github.com/draarivpatel-ui/pycorscage) | [#5 — Add CLI help snapshot coverage](https://github.com/draarivpatel-ui/pycorscage/pull/5) | 2026-12-22 |
 | [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
 | [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | [#379 — docs: fix broken example links in both published MCP guides](https://github.com/ZHangZHengEric/Sage/pull/379) | 2026-12-14 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#139 — test(criteria-compare): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/139) | 2026-12-10 |
@@ -64,7 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#32 — fix(has-valid-aria-props): allow web-only aria-* props in .web.* files](https://github.com/imssurya/eslint-plugin-native-a11y/pull/32) | 2026-12-07 |
 | [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#31 — chore(action): expose skipped and failure-groups outputs](https://github.com/surkuar/spectra-report/pull/31) | 2026-12-07 |
 | [**nyx60002/pygrit**](https://github.com/nyx60002/pygrit) | [#24 — fix(discover): skip test classes requiring constructor args with clear on_skip error](https://github.com/nyx60002/pygrit/pull/24) | 2026-12-05 |
-| [**voyager-browser/voyager**](https://github.com/voyager-browser/voyager) | [#402 — chore(deps): update minimatch to v11.0.10](https://github.com/voyager-browser/voyager/pull/402) | 2026-12-05 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,7 +74,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **37** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-22 UTC**</sub>
+<sub>Showing **37** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-23 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
