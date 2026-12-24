@@ -47,14 +47,14 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**31** merged pull requests across **21** external open-source repositories · Auto-synced on **2026-12-23 UTC**</sub>
+<sub>**31** merged pull requests across **21** external open-source repositories · Auto-synced on **2026-12-24 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
-| [**draarivpatel-ui/pycorscage**](https://github.com/draarivpatel-ui/pycorscage) | [#5 — Add CLI help snapshot coverage](https://github.com/draarivpatel-ui/pycorscage/pull/5) | 2026-12-22 |
 | [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
+| [**draarivpatel-ui/pycorscage**](https://github.com/draarivpatel-ui/pycorscage) | [#5 — Add CLI help snapshot coverage](https://github.com/draarivpatel-ui/pycorscage/pull/5) | 2026-12-22 |
 | [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | [#379 — docs: fix broken example links in both published MCP guides](https://github.com/ZHangZHengEric/Sage/pull/379) | 2026-12-14 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#139 — test(criteria-compare): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/139) | 2026-12-10 |
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#136 — chore(types): annotate criteria_import, from_doc, jira and version_check (#107)](https://github.com/gal-a/qikly/pull/136) | 2026-12-10 |
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **37** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-23 UTC**</sub>
+<sub>Showing **38** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-24 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**readygate**](https://github.com/md1qamar/readygate) | Zero-LLM container boot critical-path simulator, Compose/K8s/Dockerfile readiness-probe auditor, OTel collector passthrough detector... | TypeScript | MIT | 0 | 2026-12-24 |
 | [**wifidrop**](https://github.com/md1qamar/wifidrop) | Secure, zero-dependency local WiFi file & text receiver via QR code + 6-digit PIN | Python | — | 0 | 2026-12-22 |
 | [**mergemesh**](https://github.com/md1qamar/mergemesh) | Zero-LLM multi-agent worktree conflict predictor, cross-branch AST signature-drift & duplicate-helper auditor, loop oscillation dete... | TypeScript | MIT | 0 | 2026-12-22 |
 | [**cachefence**](https://github.com/md1qamar/cachefence) | Zero-LLM cross-tenant semantic cache, prompt-cache, and stale-context isolation auditor, trace forensics engine, and live canary pro... | TypeScript | MIT | 0 | 2026-12-21 |
