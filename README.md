@@ -47,12 +47,15 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**31** merged pull requests across **21** external open-source repositories · Auto-synced on **2026-12-24 UTC**</sub>
+<sub>**34** merged pull requests across **22** external open-source repositories · Auto-synced on **2026-12-25 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**mayone/music-pro**](https://github.com/mayone/music-pro) | [#47 — fix(songmaker): only mark song changed when tempo actually changes (#45)](https://github.com/mayone/music-pro/pull/47) | 2026-12-25 |
+| [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#29 — fix(cli): reject unknown flags and values on boolean flags](https://github.com/surkuar/spectra-report/pull/29) | 2026-12-25 |
+| [**mayone/music-pro**](https://github.com/mayone/music-pro) | [#46 — fix(songmaker): restore last tempo when tempo field is empty or non-numeric (#44)](https://github.com/mayone/music-pro/pull/46) | 2026-12-25 |
 | [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
 | [**draarivpatel-ui/pycorscage**](https://github.com/draarivpatel-ui/pycorscage) | [#5 — Add CLI help snapshot coverage](https://github.com/draarivpatel-ui/pycorscage/pull/5) | 2026-12-22 |
 | [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | [#379 — docs: fix broken example links in both published MCP guides](https://github.com/ZHangZHengEric/Sage/pull/379) | 2026-12-14 |
@@ -62,9 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#137 — test(from-doc): cover all 10 missed faults (#109)](https://github.com/gal-a/qikly/pull/137) | 2026-12-10 |
 | [**escoffier-labs/brigadestack**](https://github.com/escoffier-labs/brigadestack) | [#3411 — test(skills): verify history --limit returns newest install first](https://github.com/escoffier-labs/brigadestack/pull/3411) | 2026-12-07 |
 | [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#35 — fix(text-input): only check TextInput imported from react-native](https://github.com/imssurya/eslint-plugin-native-a11y/pull/35) | 2026-12-07 |
-| [**imssurya/eslint-plugin-native-a11y**](https://github.com/imssurya/eslint-plugin-native-a11y) | [#32 — fix(has-valid-aria-props): allow web-only aria-* props in .web.* files](https://github.com/imssurya/eslint-plugin-native-a11y/pull/32) | 2026-12-07 |
-| [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#31 — chore(action): expose skipped and failure-groups outputs](https://github.com/surkuar/spectra-report/pull/31) | 2026-12-07 |
-| [**nyx60002/pygrit**](https://github.com/nyx60002/pygrit) | [#24 — fix(discover): skip test classes requiring constructor args with clear on_skip error](https://github.com/nyx60002/pygrit/pull/24) | 2026-12-05 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **38** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-24 UTC**</sub>
+<sub>Showing **39** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-25 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**sandboxgate**](https://github.com/md1qamar/sandboxgate) | Zero-LLM OS-level sandbox policy auditor, 30-probe escape simulator, workspace verifier, policy differ, and cross-platform compiler ... | TypeScript | MIT | 0 | 2026-12-25 |
 | [**readygate**](https://github.com/md1qamar/readygate) | Zero-LLM container boot critical-path simulator, Compose/K8s/Dockerfile readiness-probe auditor, OTel collector passthrough detector... | TypeScript | MIT | 0 | 2026-12-24 |
 | [**wifidrop**](https://github.com/md1qamar/wifidrop) | Secure, zero-dependency local WiFi file & text receiver via QR code + 6-digit PIN | Python | — | 0 | 2026-12-22 |
 | [**mergemesh**](https://github.com/md1qamar/mergemesh) | Zero-LLM multi-agent worktree conflict predictor, cross-branch AST signature-drift & duplicate-helper auditor, loop oscillation dete... | TypeScript | MIT | 0 | 2026-12-22 |
