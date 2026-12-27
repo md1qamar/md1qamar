@@ -47,24 +47,24 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**35** merged pull requests across **23** external open-source repositories · Auto-synced on **2026-12-26 UTC**</sub>
+<sub>**43** merged pull requests across **27** external open-source repositories · Auto-synced on **2026-12-27 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**RasikGaming/sounddeck**](https://github.com/RasikGaming/sounddeck) | [#32 — test(lyrics): add unit tests for _paginate() and LRC edge cases (#29)](https://github.com/RasikGaming/sounddeck/pull/32) | 2026-12-27 |
+| [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#77 — fix(load): check calibration rates against integer counts at stated n (#76)](https://github.com/aniketatgithub/conformal-gate/pull/77) | 2026-12-27 |
+| [**aniketatgithub/camelguard**](https://github.com/aniketatgithub/camelguard) | [#55 — fix(validate): reject stray or unbalanced braces in interpolate template (#54)](https://github.com/aniketatgithub/camelguard/pull/55) | 2026-12-27 |
+| [**RasikGaming/sounddeck**](https://github.com/RasikGaming/sounddeck) | [#13 — feat(i18n): add Hindi locale (locales/hi.json) (#10)](https://github.com/RasikGaming/sounddeck/pull/13) | 2026-12-26 |
+| [**flymysql/dsh-remote**](https://github.com/flymysql/dsh-remote) | [#653 — fix(paths): handle Windows drive roots in relPathUnder (#608)](https://github.com/flymysql/dsh-remote/pull/653) | 2026-12-26 |
+| [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#175 — test(nlp): add 30 past-participle pairs to English lemma fixture (#156)](https://github.com/inakilasa/lumiglot/pull/175) | 2026-12-26 |
+| [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#174 — test(subtitles): add direct unit tests for cleanCueText and normaliseNewlines (#158)](https://github.com/inakilasa/lumiglot/pull/174) | 2026-12-26 |
+| [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#172 — feat(nlp): add 10 missing irregular verb forms (#155)](https://github.com/inakilasa/lumiglot/pull/172) | 2026-12-26 |
 | [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#75 — fix(load): check mean_prediction_set_size against emit_rate bounds (#74)](https://github.com/aniketatgithub/conformal-gate/pull/75) | 2026-12-26 |
 | [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#29 — fix(cli): reject unknown flags and values on boolean flags](https://github.com/surkuar/spectra-report/pull/29) | 2026-12-25 |
 | [**mayone/music-pro**](https://github.com/mayone/music-pro) | [#47 — fix(songmaker): only mark song changed when tempo actually changes (#45)](https://github.com/mayone/music-pro/pull/47) | 2026-12-25 |
 | [**mayone/music-pro**](https://github.com/mayone/music-pro) | [#46 — fix(songmaker): restore last tempo when tempo field is empty or non-numeric (#44)](https://github.com/mayone/music-pro/pull/46) | 2026-12-25 |
-| [**qanvass/root-justice**](https://github.com/qanvass/root-justice) | [#6 — docs: add feature request and pull request templates (#5)](https://github.com/qanvass/root-justice/pull/6) | 2026-12-07 |
-| [**draarivpatel-ui/pycorscage**](https://github.com/draarivpatel-ui/pycorscage) | [#5 — Add CLI help snapshot coverage](https://github.com/draarivpatel-ui/pycorscage/pull/5) | 2026-12-22 |
-| [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | [#379 — docs: fix broken example links in both published MCP guides](https://github.com/ZHangZHengEric/Sage/pull/379) | 2026-12-14 |
-| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#139 — test(criteria-compare): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/139) | 2026-12-10 |
-| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#136 — chore(types): annotate criteria_import, from_doc, jira and version_check (#107)](https://github.com/gal-a/qikly/pull/136) | 2026-12-10 |
-| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#138 — test(approval): cover 11 real missed faults (#109)](https://github.com/gal-a/qikly/pull/138) | 2026-12-10 |
-| [**gal-a/qikly**](https://github.com/gal-a/qikly) | [#137 — test(from-doc): cover all 10 missed faults (#109)](https://github.com/gal-a/qikly/pull/137) | 2026-12-10 |
-| [**escoffier-labs/brigadestack**](https://github.com/escoffier-labs/brigadestack) | [#3411 — test(skills): verify history --limit returns newest install first](https://github.com/escoffier-labs/brigadestack/pull/3411) | 2026-12-07 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **40** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-26 UTC**</sub>
+<sub>Showing **41** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-27 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**designgate**](https://github.com/md1qamar/designgate) | Zero-LLM agent-ready design system compiler, W3C DTCG token-graph & WCAG/APCA contrast auditor, CIEDE2000 style-drift repairer, and ... | TypeScript | MIT | 0 | 2026-12-27 |
 | [**harforge**](https://github.com/md1qamar/harforge) | Zero-LLM API reverse-engineering compiler: compiles HAR traces, cURL logs, NDJSON fetch traces, and JS/TS bundles into typed TypeScr... | TypeScript | MIT | 0 | 2026-12-26 |
 | [**sandboxgate**](https://github.com/md1qamar/sandboxgate) | Zero-LLM OS-level sandbox policy auditor, 30-probe escape simulator, workspace verifier, policy differ, and cross-platform compiler ... | TypeScript | MIT | 0 | 2026-12-25 |
 | [**readygate**](https://github.com/md1qamar/readygate) | Zero-LLM container boot critical-path simulator, Compose/K8s/Dockerfile readiness-probe auditor, OTel collector passthrough detector... | TypeScript | MIT | 0 | 2026-12-24 |
