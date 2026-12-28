@@ -47,12 +47,15 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**43** merged pull requests across **27** external open-source repositories · Auto-synced on **2026-12-27 UTC**</sub>
+<sub>**46** merged pull requests across **27** external open-source repositories · Auto-synced on **2026-12-28 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#79 — fix(load): check per_label bucket rates against integer counts at bucket n (#78)](https://github.com/aniketatgithub/conformal-gate/pull/79) | 2026-12-28 |
+| [**aniketatgithub/camelguard**](https://github.com/aniketatgithub/camelguard) | [#57 — fix(validate): reject extract schema field names containing '.' (#56)](https://github.com/aniketatgithub/camelguard/pull/57) | 2026-12-28 |
+| [**RasikGaming/sounddeck**](https://github.com/RasikGaming/sounddeck) | [#31 — test(config): add unit tests for load_locale() fallback and t() (#28)](https://github.com/RasikGaming/sounddeck/pull/31) | 2026-12-28 |
 | [**RasikGaming/sounddeck**](https://github.com/RasikGaming/sounddeck) | [#32 — test(lyrics): add unit tests for _paginate() and LRC edge cases (#29)](https://github.com/RasikGaming/sounddeck/pull/32) | 2026-12-27 |
 | [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#77 — fix(load): check calibration rates against integer counts at stated n (#76)](https://github.com/aniketatgithub/conformal-gate/pull/77) | 2026-12-27 |
 | [**aniketatgithub/camelguard**](https://github.com/aniketatgithub/camelguard) | [#55 — fix(validate): reject stray or unbalanced braces in interpolate template (#54)](https://github.com/aniketatgithub/camelguard/pull/55) | 2026-12-27 |
@@ -62,9 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#174 — test(subtitles): add direct unit tests for cleanCueText and normaliseNewlines (#158)](https://github.com/inakilasa/lumiglot/pull/174) | 2026-12-26 |
 | [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#172 — feat(nlp): add 10 missing irregular verb forms (#155)](https://github.com/inakilasa/lumiglot/pull/172) | 2026-12-26 |
 | [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#75 — fix(load): check mean_prediction_set_size against emit_rate bounds (#74)](https://github.com/aniketatgithub/conformal-gate/pull/75) | 2026-12-26 |
-| [**surkuar/spectra-report**](https://github.com/surkuar/spectra-report) | [#29 — fix(cli): reject unknown flags and values on boolean flags](https://github.com/surkuar/spectra-report/pull/29) | 2026-12-25 |
-| [**mayone/music-pro**](https://github.com/mayone/music-pro) | [#47 — fix(songmaker): only mark song changed when tempo actually changes (#45)](https://github.com/mayone/music-pro/pull/47) | 2026-12-25 |
-| [**mayone/music-pro**](https://github.com/mayone/music-pro) | [#46 — fix(songmaker): restore last tempo when tempo field is empty or non-numeric (#44)](https://github.com/mayone/music-pro/pull/46) | 2026-12-25 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,7 +74,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **41** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-27 UTC**</sub>
+<sub>Showing **41** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-28 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
@@ -103,7 +103,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**chronowarp**](https://github.com/md1qamar/chronowarp) | Full-stack synchronized time-travel scrubber for live apps. Warp Node/Python backend and browser clocks in lockstep — zero code edit... | TypeScript | MIT | 1 | 2026-12-04 |
 | [**toolgauge**](https://github.com/md1qamar/toolgauge) | Zero-LLM WebMCP, MCP, and AI-agent tool description auditor, semantic collision detector, and controlled A/B tool-selection evaluati... | TypeScript | MIT | 0 | 2026-12-04 |
 | [**tensorshield**](https://github.com/md1qamar/tensorshield) | Zero-LLM local LLM model-file security auditor and clean GGUF rebuilder for GGUF, Safetensors, PyTorch Pickle, and Jinja2 chat templ... | TypeScript | MIT | 0 | 2026-12-03 |
-| [**flashnote**](https://github.com/md1qamar/flashnote) | 110 KB pure-Win32 Windows note-taking tool with frameless sticky notes that opens instantaneously and stays O(1) fast at 10,000+ notes. | C# | MIT | 0 | 2026-12-03 |
+| [**flashnote**](https://github.com/md1qamar/flashnote) | 111.5 KB pure-Win32 Windows note-taking tool with frameless sticky notes that opens instantaneously and stays O(1) fast at 10,000+ n... | C# | MIT | 0 | 2026-12-03 |
 | [**burnguard**](https://github.com/md1qamar/burnguard) | Zero-LLM AI endpoint cost-drain static auditor, 10-request budget-attack probe, and token-aware rate-limiting SSE proxy. | TypeScript | MIT | 0 | 2026-12-02 |
 | [**archink**](https://github.com/md1qamar/archink) | Zero-LLM editorial SVG & interactive HTML diagram compiler, codebase topology extractor, Mermaid-to-SVG engine, and architecture dri... | TypeScript | MIT | 0 | 2026-12-01 |
 | [**cipherbom**](https://github.com/md1qamar/cipherbom) | Zero-LLM CycloneDX 1.6 CBOM generator, quantum and lattice exposure analyzer, ASN.1 PEM/JWK/SSH inspector, and crypto-agility gate. | TypeScript | MIT | 0 | 2026-12-01 |
