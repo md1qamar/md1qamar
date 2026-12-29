@@ -47,12 +47,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**46** merged pull requests across **27** external open-source repositories · Auto-synced on **2026-12-28 UTC**</sub>
+<sub>**47** merged pull requests across **28** external open-source repositories · Auto-synced on **2026-12-29 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**hmcelik/stem-splitter**](https://github.com/hmcelik/stem-splitter) | [#12 — fix(gui): keep previous session log as app.previous.log (#8)](https://github.com/hmcelik/stem-splitter/pull/12) | 2026-12-28 |
 | [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#79 — fix(load): check per_label bucket rates against integer counts at bucket n (#78)](https://github.com/aniketatgithub/conformal-gate/pull/79) | 2026-12-28 |
 | [**aniketatgithub/camelguard**](https://github.com/aniketatgithub/camelguard) | [#57 — fix(validate): reject extract schema field names containing '.' (#56)](https://github.com/aniketatgithub/camelguard/pull/57) | 2026-12-28 |
 | [**RasikGaming/sounddeck**](https://github.com/RasikGaming/sounddeck) | [#31 — test(config): add unit tests for load_locale() fallback and t() (#28)](https://github.com/RasikGaming/sounddeck/pull/31) | 2026-12-28 |
@@ -64,7 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#175 — test(nlp): add 30 past-participle pairs to English lemma fixture (#156)](https://github.com/inakilasa/lumiglot/pull/175) | 2026-12-26 |
 | [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#174 — test(subtitles): add direct unit tests for cleanCueText and normaliseNewlines (#158)](https://github.com/inakilasa/lumiglot/pull/174) | 2026-12-26 |
 | [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#172 — feat(nlp): add 10 missing irregular verb forms (#155)](https://github.com/inakilasa/lumiglot/pull/172) | 2026-12-26 |
-| [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#75 — fix(load): check mean_prediction_set_size against emit_rate bounds (#74)](https://github.com/aniketatgithub/conformal-gate/pull/75) | 2026-12-26 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **41** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-28 UTC**</sub>
+<sub>Showing **42** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-29 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**interleave**](https://github.com/md1qamar/interleave) | Zero-LLM explicit-state model checker, deterministic async interleaving explorer, TOCTOU AST auditor, and counterexample replay test... | TypeScript | MIT | 0 | 2026-12-29 |
 | [**designgate**](https://github.com/md1qamar/designgate) | Zero-LLM agent-ready design system compiler, W3C DTCG token-graph & WCAG/APCA contrast auditor, CIEDE2000 style-drift repairer, and ... | TypeScript | MIT | 0 | 2026-12-27 |
 | [**harforge**](https://github.com/md1qamar/harforge) | Zero-LLM API reverse-engineering compiler: compiles HAR traces, cURL logs, NDJSON fetch traces, and JS/TS bundles into typed TypeScr... | TypeScript | MIT | 0 | 2026-12-26 |
 | [**sandboxgate**](https://github.com/md1qamar/sandboxgate) | Zero-LLM OS-level sandbox policy auditor, 30-probe escape simulator, workspace verifier, policy differ, and cross-platform compiler ... | TypeScript | MIT | 0 | 2026-12-25 |
