@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**47** merged pull requests across **28** external open-source repositories · Auto-synced on **2026-12-29 UTC**</sub>
+<sub>**47** merged pull requests across **28** external open-source repositories · Auto-synced on **2026-12-30 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,16 +74,18 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **42** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-29 UTC**</sub>
+<sub>Showing **44** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-30 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**testfence**](https://github.com/md1qamar/testfence) | Zero-LLM testing-environment exfiltration auditor, fixture PII/credential scrubber, CI test-artifact leak detector, and live egress/... | TypeScript | MIT | 0 | 2026-12-30 |
 | [**interleave**](https://github.com/md1qamar/interleave) | Zero-LLM explicit-state model checker, deterministic async interleaving explorer, TOCTOU AST auditor, and counterexample replay test... | TypeScript | MIT | 0 | 2026-12-29 |
 | [**designgate**](https://github.com/md1qamar/designgate) | Zero-LLM agent-ready design system compiler, W3C DTCG token-graph & WCAG/APCA contrast auditor, CIEDE2000 style-drift repairer, and ... | TypeScript | MIT | 0 | 2026-12-27 |
 | [**harforge**](https://github.com/md1qamar/harforge) | Zero-LLM API reverse-engineering compiler: compiles HAR traces, cURL logs, NDJSON fetch traces, and JS/TS bundles into typed TypeScr... | TypeScript | MIT | 0 | 2026-12-26 |
 | [**sandboxgate**](https://github.com/md1qamar/sandboxgate) | Zero-LLM OS-level sandbox policy auditor, 30-probe escape simulator, workspace verifier, policy differ, and cross-platform compiler ... | TypeScript | MIT | 0 | 2026-12-25 |
+| [**PigTV**](https://github.com/md1qamar/PigTV) | Claude assisted development of a web based stream viewer | — | GPL-3.0 | 0 | 2026-12-25 |
 | [**readygate**](https://github.com/md1qamar/readygate) | Zero-LLM container boot critical-path simulator, Compose/K8s/Dockerfile readiness-probe auditor, OTel collector passthrough detector... | TypeScript | MIT | 0 | 2026-12-24 |
 | [**wifidrop**](https://github.com/md1qamar/wifidrop) | Secure, zero-dependency local WiFi file & text receiver via QR code + 6-digit PIN | Python | — | 0 | 2026-12-22 |
 | [**mergemesh**](https://github.com/md1qamar/mergemesh) | Zero-LLM multi-agent worktree conflict predictor, cross-branch AST signature-drift & duplicate-helper auditor, loop oscillation dete... | TypeScript | MIT | 0 | 2026-12-22 |
