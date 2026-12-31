@@ -47,12 +47,14 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**47** merged pull requests across **28** external open-source repositories · Auto-synced on **2026-12-30 UTC**</sub>
+<sub>**49** merged pull requests across **30** external open-source repositories · Auto-synced on **2026-12-31 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
 | Project | Merged Pull Request | Date |
 | --- | --- | --- |
+| [**Furkanaydn44/circom-lens**](https://github.com/Furkanaydn44/circom-lens) | [#11 — fix(core): include install hint on invalid CIRCOM_PATH version check](https://github.com/Furkanaydn44/circom-lens/pull/11) | 2026-12-31 |
+| [**kestrel-research/flypi**](https://github.com/kestrel-research/flypi) | [#57 — examples: add read-only preflight check script (#56)](https://github.com/kestrel-research/flypi/pull/57) | 2026-12-30 |
 | [**hmcelik/stem-splitter**](https://github.com/hmcelik/stem-splitter) | [#12 — fix(gui): keep previous session log as app.previous.log (#8)](https://github.com/hmcelik/stem-splitter/pull/12) | 2026-12-28 |
 | [**aniketatgithub/conformal-gate**](https://github.com/aniketatgithub/conformal-gate) | [#79 — fix(load): check per_label bucket rates against integer counts at bucket n (#78)](https://github.com/aniketatgithub/conformal-gate/pull/79) | 2026-12-28 |
 | [**aniketatgithub/camelguard**](https://github.com/aniketatgithub/camelguard) | [#57 — fix(validate): reject extract schema field names containing '.' (#56)](https://github.com/aniketatgithub/camelguard/pull/57) | 2026-12-28 |
@@ -63,8 +65,6 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 | [**RasikGaming/sounddeck**](https://github.com/RasikGaming/sounddeck) | [#13 — feat(i18n): add Hindi locale (locales/hi.json) (#10)](https://github.com/RasikGaming/sounddeck/pull/13) | 2026-12-26 |
 | [**flymysql/dsh-remote**](https://github.com/flymysql/dsh-remote) | [#653 — fix(paths): handle Windows drive roots in relPathUnder (#608)](https://github.com/flymysql/dsh-remote/pull/653) | 2026-12-26 |
 | [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#175 — test(nlp): add 30 past-participle pairs to English lemma fixture (#156)](https://github.com/inakilasa/lumiglot/pull/175) | 2026-12-26 |
-| [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#174 — test(subtitles): add direct unit tests for cleanCueText and normaliseNewlines (#158)](https://github.com/inakilasa/lumiglot/pull/174) | 2026-12-26 |
-| [**inakilasa/lumiglot**](https://github.com/inakilasa/lumiglot) | [#172 — feat(nlp): add 10 missing irregular verb forms (#155)](https://github.com/inakilasa/lumiglot/pull/172) | 2026-12-26 |
 <!-- merged-prs:end -->
 
 ---
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **44** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-30 UTC**</sub>
+<sub>Showing **45** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-31 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**scangate**](https://github.com/md1qamar/scangate) | Zero-LLM PostgreSQL & ORM sequential-scan, ESR composite index, N+1 amplification, EXPLAIN JSON, and zero-downtime DDL migration gate. | TypeScript | MIT | 0 | 2026-12-31 |
 | [**testfence**](https://github.com/md1qamar/testfence) | Zero-LLM testing-environment exfiltration auditor, fixture PII/credential scrubber, CI test-artifact leak detector, and live egress/... | TypeScript | MIT | 0 | 2026-12-30 |
 | [**interleave**](https://github.com/md1qamar/interleave) | Zero-LLM explicit-state model checker, deterministic async interleaving explorer, TOCTOU AST auditor, and counterexample replay test... | TypeScript | MIT | 0 | 2026-12-29 |
 | [**designgate**](https://github.com/md1qamar/designgate) | Zero-LLM agent-ready design system compiler, W3C DTCG token-graph & WCAG/APCA contrast auditor, CIEDE2000 style-drift repairer, and ... | TypeScript | MIT | 0 | 2026-12-27 |
