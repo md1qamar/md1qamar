@@ -47,7 +47,7 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 ## Merged Open-Source Contributions
 
 <!-- merged-prs-stats:start -->
-<sub>**49** merged pull requests across **30** external open-source repositories · Auto-synced on **2026-12-31 UTC**</sub>
+<sub>**49** merged pull requests across **30** external open-source repositories · Auto-synced on **2027-01-01 UTC**</sub>
 <!-- merged-prs-stats:end -->
 
 <!-- merged-prs:start -->
@@ -74,12 +74,13 @@ Available for **paid open-source sprints, contract engineering, and custom softw
 <img src="./assets/stats-card.svg" width="100%" alt="Live GitHub Open-Source Snapshot" />
 
 <!-- shipped-stats:start -->
-<sub>Showing **45** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2026-12-31 UTC**</sub>
+<sub>Showing **46** public repositories (**3** stars total) · Auto-synced via GitHub Actions on **2027-01-01 UTC**</sub>
 <!-- shipped-stats:end -->
 
 <!-- daily-repos:start -->
 | Repository | What It Does | Stack | License | Stars | Shipped |
 | --- | --- | --- | --- | ---: | --- |
+| [**beacongate**](https://github.com/md1qamar/beacongate) | Zero-LLM telemetry beacon privacy auditor, CNAME-cloak & proxy uncloaker, HAR/pixel payload forensics engine, and live local sink ve... | TypeScript | MIT | 0 | 2027-01-01 |
 | [**scangate**](https://github.com/md1qamar/scangate) | Zero-LLM PostgreSQL & ORM sequential-scan, ESR composite index, N+1 amplification, EXPLAIN JSON, and zero-downtime DDL migration gate. | TypeScript | MIT | 0 | 2026-12-31 |
 | [**testfence**](https://github.com/md1qamar/testfence) | Zero-LLM testing-environment exfiltration auditor, fixture PII/credential scrubber, CI test-artifact leak detector, and live egress/... | TypeScript | MIT | 0 | 2026-12-30 |
 | [**interleave**](https://github.com/md1qamar/interleave) | Zero-LLM explicit-state model checker, deterministic async interleaving explorer, TOCTOU AST auditor, and counterexample replay test... | TypeScript | MIT | 0 | 2026-12-29 |
